@@ -8,4 +8,8 @@
 ‎     · app/src/main/res/values/arrays.xml
 ‎     · app/src/main/res/values/strings.xml
 ‎     · .github/workflows/build.yml
+  ‎· app/src/main/res/drawable/ic_xos_clear_gear.xml
+‎     · app/src/main/res/values/arrays.xml
+‎     · app/src/main/res/values/strings.xml
+‎     · .github/workflows/build.yml
   
